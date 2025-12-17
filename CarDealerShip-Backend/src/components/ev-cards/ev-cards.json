@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_ev_cards_ev_cards",
+  "info": {
+    "displayName": "EVCards"
+  },
+  "options": {},
+  "attributes": {
+    "icon_link": {
+      "type": "text"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_rent_car_cards_rent_car_cards",
+  "info": {
+    "displayName": "Rent_Car_Cards"
+  },
+  "options": {},
+  "attributes": {
+    "makeModel": {
+      "type": "text"
+    },
+    "category": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "text"
+    },
+    "dailyRate": {
+      "type": "biginteger"
+    },
+    "rateCurrency": {
+      "type": "string"
+    },
+    "minRentalDays": {
+      "type": "biginteger"
+    },
+    "transmission": {
+      "type": "string"
+    },
+    "seating": {
+      "type": "integer"
+    },
+    "fuelType": {
+      "type": "string"
+    },
+    "distanceLimit": {
+      "type": "string"
+    },
+    "isAvailable": {
+      "type": "boolean"
+    },
+    "detailsLink": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

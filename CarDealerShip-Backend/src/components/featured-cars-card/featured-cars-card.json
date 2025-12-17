@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_featured_cars_card_featured_cars_cards",
+  "info": {
+    "displayName": "FeaturedCarsCard"
+  },
+  "options": {},
+  "attributes": {
+    "primaryModel": {
+      "type": "text"
+    },
+    "fullTitle": {
+      "type": "text"
+    },
+    "originalPrice": {
+      "type": "integer"
+    },
+    "currentPrice": {
+      "type": "integer"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "bodyStyle": {
+      "type": "string"
+    },
+    "transmission": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

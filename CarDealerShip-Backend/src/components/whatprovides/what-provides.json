@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_whatprovides_what_provides",
+  "info": {
+    "displayName": "WhatProvides"
+  },
+  "options": {},
+  "attributes": {
+    "img_url": {
+      "type": "text"
+    },
+    "title": {
+      "type": "text"
+    },
+    "top_description": {
+      "type": "text"
+    },
+    "provides_checks": {
+      "type": "component",
+      "component": "cheks.checks",
+      "repeatable": true
+    },
+    "bottom_description": {
+      "type": "text"
+    },
+    "cta_btn_title": {
+      "type": "string"
+    },
+    "ceo_img_url": {
+      "type": "text"
+    },
+    "ceo_name": {
+      "type": "string"
+    },
+    "ceo_role": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

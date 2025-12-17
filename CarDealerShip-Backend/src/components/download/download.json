@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_download_downloads",
+  "info": {
+    "displayName": "Download"
+  },
+  "options": {},
+  "attributes": {
+    "Download_title": {
+      "type": "text"
+    },
+    "Download_Description": {
+      "type": "text"
+    },
+    "download_checks": {
+      "type": "component",
+      "component": "cheks.checks",
+      "repeatable": true
+    },
+    "download_img_url": {
+      "type": "text"
+    },
+    "app_store_link": {
+      "type": "text"
+    },
+    "play_store_link": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

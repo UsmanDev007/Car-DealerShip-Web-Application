@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "About_Hero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    },
+    "About_us_title": {
+      "type": "text"
+    },
+    "About_us_subtitle": {
+      "type": "text"
+    },
+    "About_us_description": {
+      "type": "text"
+    },
+    "About_us_bottom_detail": {
+      "type": "text"
+    },
+    "Ceo_img_url": {
+      "type": "text"
+    },
+    "About_Team": {
+      "type": "component",
+      "component": "team.team",
+      "repeatable": true
+    },
+    "About_FAQS": {
+      "type": "component",
+      "component": "faqs.faqs",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "explores",
+  "info": {
+    "singularName": "explore",
+    "pluralName": "explores",
+    "displayName": "Explore"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Explore_Hero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    },
+    "Car_Cards": {
+      "type": "component",
+      "component": "explore-car-card.explore-car-card",
+      "repeatable": true
+    }
+  }
+}

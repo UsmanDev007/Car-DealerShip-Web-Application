@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_explore_car_card_explore_car_cards",
+  "info": {
+    "displayName": "Explore_Car_Card"
+  },
+  "options": {},
+  "attributes": {
+    "makeModel": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "price": {
+      "type": "integer"
+    },
+    "fuelType": {
+      "type": "string"
+    },
+    "transmission": {
+      "type": "string"
+    },
+    "seating": {
+      "type": "integer"
+    },
+    "mileage": {
+      "type": "integer"
+    },
+    "imageUrl": {
+      "type": "text"
+    },
+    "featuers": {
+      "type": "text"
+    },
+    "history": {
+      "type": "text"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

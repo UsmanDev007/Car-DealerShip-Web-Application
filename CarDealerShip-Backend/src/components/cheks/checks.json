@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_cheks_checks",
+  "info": {
+    "displayName": "Checks"
+  },
+  "options": {},
+  "attributes": {
+    "icon_link": {
+      "type": "string"
+    },
+    "title": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

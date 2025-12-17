@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_team_teams",
+  "info": {
+    "displayName": "Team"
+  },
+  "options": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "Role": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone_number": {
+      "type": "biginteger"
+    },
+    "img_url": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

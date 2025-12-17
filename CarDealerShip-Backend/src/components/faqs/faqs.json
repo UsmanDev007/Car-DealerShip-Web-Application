@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_faqs_faqs",
+  "info": {
+    "displayName": "FAQS"
+  },
+  "options": {},
+  "attributes": {
+    "topic": {
+      "type": "text"
+    },
+    "detail": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "rent_cars",
+  "info": {
+    "singularName": "rent-car",
+    "pluralName": "rent-cars",
+    "displayName": "RentCar"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "RentCar_Hero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    },
+    "RentCar_Cards": {
+      "type": "component",
+      "component": "rent-car-cards.rent-car-cards",
+      "repeatable": true
+    }
+  }
+}

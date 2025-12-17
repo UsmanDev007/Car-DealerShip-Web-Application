@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Home_Hero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    },
+    "Home_EV": {
+      "type": "component",
+      "component": "ev-cards.ev-cards",
+      "repeatable": true
+    },
+    "Home_Featured_Cars_Cards": {
+      "type": "component",
+      "component": "featured-cars-card.featured-cars-card",
+      "repeatable": true
+    },
+    "Home_What_Provides": {
+      "type": "component",
+      "component": "whatprovides.what-provides",
+      "repeatable": false
+    },
+    "Home_Our_Partners": {
+      "type": "component",
+      "component": "image.image",
+      "repeatable": true
+    },
+    "Home_Download": {
+      "type": "component",
+      "component": "download.download",
+      "repeatable": false
+    }
+  }
+}
